@@ -158,7 +158,7 @@
     "react-devtools-core/ws": "7.5.11",
     "terser": "5.51.3",
     "**/terser": "5.51.3",
-    "cross-spawn": "7.1.0",
-    "**/cross-spawn": "7.1.0"
+    "cross-spawn": "7.1.1",
+    "**/cross-spawn": "7.1.1"
   }
 }
