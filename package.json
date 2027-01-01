@@ -160,11 +160,13 @@
     "**/terser": "5.51.3",
     "cross-spawn": "7.1.1",
     "**/cross-spawn": "7.1.1",
-    "glob": "14.0.6",
-    "**/glob": "14.0.6",
+    "glob": "14.0.9",
+    "**/glob": "14.0.9",
     "**/flat-cache": "4.0.1",
     "**/chromium-edge-launcher": "0.3.0",
     "**/test-exclude": "8.0.0",
-    "**/babel-jest": "30.5.2"
+    "**/babel-jest": "30.5.2",
+    "**/glob/minimatch": "11.0.25",
+    "**/test-exclude/minimatch": "11.0.25"
   }
 }
